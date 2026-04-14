@@ -1,0 +1,127 @@
+🧾 PRD — ExamSathi (v1)
+🧠 Product Vision
+
+Help Indian students quickly understand and act on government exam opportunities with clear, structured, and reliable information.
+
+🎯 Target Users
+Students preparing for:
+SSC
+Banking
+Railways
+State exams
+❗ Problem Statement
+Information is scattered
+Hard to understand eligibility & steps
+Too much clutter, low clarity
+🥇 PHASE 1 — MVP (VERY DETAILED)
+🎯 Goal
+
+Deliver clear, structured exam information for 1 category (e.g. SSC)
+
+🧩 Features
+1. 📰 Exam Listing Page
+✅ What it shows:
+List of exams (latest first)
+Each card:
+Exam name
+Organization (SSC, etc.)
+Last date
+Status:
+Upcoming
+Form Open
+Closed
+🔍 Filters:
+Category (only 1 for now)
+Status
+Qualification (optional basic)
+2. 📄 Exam Detail Page (CORE FEATURE 🔥)
+
+Each exam page must be clean & structured
+
+🧱 Sections:
+🟢 Overview
+3–4 line summary
+Who should apply
+📅 Important Dates
+Notification date
+Form start
+Last date
+🎓 Eligibility
+Education
+Age limit
+Attempts
+💼 Job Details
+Posts
+Salary range
+Job type
+📝 Application Steps (VERY IMPORTANT)
+Step-by-step guide:
+Go to official site
+Register
+Fill form
+Upload docs
+🔗 Important Links
+Official notification
+Apply link
+📌 Status Tag
+Open / Closed / Coming Soon
+🔍 3. Search (Basic)
+Keyword search:
+“SSC CGL”
+Use simple DB search
+🛠️ 4. Admin (Basic — internal)
+Add / edit exams manually
+No UI needed initially (can use DB or simple panel)
+🗄️ 5. Data Model (high-level)
+
+Tables:
+
+exams
+exam_dates
+eligibility
+job_details
+❌ Not in Phase 1
+Auth
+AI
+Alerts
+User profiles
+Advanced search
+🎯 Success Criteria
+User can:
+Find exam
+Understand eligibility
+Know what to do next
+🥈 PHASE 2 — Smart Features
+🤖 AI Q&A on exam page
+🔔 Alerts (form open, last date)
+👤 User login/signup
+❤️ Save/bookmark exams
+🥉 PHASE 3 — Personalization
+User profile
+Exam preferences
+Recommended exams
+Search history
+🏆 PHASE 4 — Advanced Insights
+Result analysis
+Cutoff trends
+Rank calculator
+Performance analytics
+🧠 PHASE 5 — Platform Expansion
+Multiple categories:
+Banking, Railway, State
+Mobile app
+Multi-language support
+🧩 PHASE 6 — Admin + Analytics
+User behavior dashboard
+Trending exams
+Search analytics
+System monitoring
+💰 PHASE 7 — Monetization
+Premium alerts
+Advanced insights
+Ad integration
+⚡ Final Product Journey
+Phase 1 → Value (clarity)
+Phase 2 → Engagement
+Phase 3 → Personalization
+Phase 4+ → Scale + monetization
